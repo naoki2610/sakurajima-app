@@ -2,8 +2,20 @@
   "volcano": {
     "hasAshfallWarning": true,
     "directionText": "東（鹿屋市輝北方向）",
-    "validUntil": "2026-12-06T23:00:31.801Z",
+    "validUntil": "2026-12-07T07:33:10.257Z",
     "recentEruptions": [
+      {
+        "time": "2026-12-06T17:00:00Z",
+        "title": "降灰予報（定時）"
+      },
+      {
+        "time": "2026-12-06T14:00:00Z",
+        "title": "降灰予報（定時）"
+      },
+      {
+        "time": "2026-12-06T11:00:00Z",
+        "title": "降灰予報（定時）"
+      },
       {
         "time": "2026-12-06T08:00:00Z",
         "title": "降灰予報（定時）"
@@ -30,18 +42,6 @@
       },
       {
         "time": "2026-12-05T14:00:00Z",
-        "title": "降灰予報（定時）"
-      },
-      {
-        "time": "2026-12-05T11:00:00Z",
-        "title": "降灰予報（定時）"
-      },
-      {
-        "time": "2026-12-05T08:00:00Z",
-        "title": "降灰予報（定時）"
-      },
-      {
-        "time": "2026-12-05T05:00:00Z",
         "title": "降灰予報（定時）"
       }
     ],
@@ -94,13 +94,27 @@
   },
   "hourlyForecast": [
     {
-      "time": "17:00",
+      "time": "1:00",
       "offset": -3,
-      "temp": 23,
-      "windSpeed": 26.8,
-      "windDir": 241,
-      "windSpeed1000m": 12.7,
-      "windDir1000m": 235,
+      "temp": 22,
+      "windSpeed": 22.5,
+      "windDir": 259,
+      "windSpeed1000m": 14.2,
+      "windDir1000m": 243,
+      "pressure": 1013.7,
+      "info": {
+        "icon": "☔",
+        "text": "雨"
+      }
+    },
+    {
+      "time": "2:00",
+      "offset": -2,
+      "temp": 22,
+      "windSpeed": 30.6,
+      "windDir": 246,
+      "windSpeed1000m": 14.7,
+      "windDir1000m": 245,
       "pressure": 1013.8,
       "info": {
         "icon": "☔",
@@ -108,84 +122,70 @@
       }
     },
     {
-      "time": "18:00",
-      "offset": -2,
-      "temp": 23,
-      "windSpeed": 24.4,
-      "windDir": 230,
-      "windSpeed1000m": 12.6,
-      "windDir1000m": 239,
-      "pressure": 1014.1,
-      "info": {
-        "icon": "☔",
-        "text": "雨"
-      }
-    },
-    {
-      "time": "19:00",
+      "time": "3:00",
       "offset": -1,
-      "temp": 22,
-      "windSpeed": 20.4,
-      "windDir": 237,
-      "windSpeed1000m": 11.7,
-      "windDir1000m": 236,
-      "pressure": 1014.3,
+      "temp": 23,
+      "windSpeed": 26.6,
+      "windDir": 260,
+      "windSpeed1000m": 14.7,
+      "windDir1000m": 248,
+      "pressure": 1013.7,
       "info": {
         "icon": "☔",
         "text": "雨"
       }
     },
     {
-      "time": "20:00",
+      "time": "4:00",
       "offset": 0,
-      "temp": 22,
-      "windSpeed": 21.8,
-      "windDir": 230,
-      "windSpeed1000m": 11,
-      "windDir1000m": 229,
-      "pressure": 1014.5,
+      "temp": 23,
+      "windSpeed": 24.5,
+      "windDir": 253,
+      "windSpeed1000m": 13.4,
+      "windDir1000m": 256,
+      "pressure": 1013.7,
       "info": {
         "icon": "☔",
         "text": "雨"
       }
     },
     {
-      "time": "21:00",
+      "time": "5:00",
       "offset": 1,
-      "temp": 22,
-      "windSpeed": 21.3,
-      "windDir": 243,
-      "windSpeed1000m": 10.4,
-      "windDir1000m": 224,
-      "pressure": 1014.4,
+      "temp": 23,
+      "windSpeed": 17.9,
+      "windDir": 272,
+      "windSpeed1000m": 11.9,
+      "windDir1000m": 267,
+      "pressure": 1013.7,
       "info": {
         "icon": "☔",
         "text": "雨"
       }
     },
     {
-      "time": "22:00",
+      "time": "6:00",
       "offset": 2,
       "temp": 22,
-      "windSpeed": 19,
-      "windDir": 234,
-      "windSpeed1000m": 11.2,
-      "windDir1000m": 225,
-      "pressure": 1014.6,
+      "windSpeed": 19.6,
+      "windDir": 263,
+      "windSpeed1000m": 10.5,
+      "windDir1000m": 276,
+      "pressure": 1014.2,
       "info": {
         "icon": "☔",
         "text": "雨"
       }
     },
     {
-      "time": "23:00",
+      "time": "7:00",
       "offset": 3,
       "temp": 22,
-      "windSpeed": 21.2,
-      "windDir": 233,
-      "windSpeed1000m": 12.2,
-      "windDir1000m": 227,
-      "pressure": 1014.4,
+      "windSpeed": 19.4,
+      "windDir": 261,
+      "windSpeed1000m": 9.1,
+      "windDir1000m": 277,
+      "pressure": 1014.3,
       "info": {
         "icon": "☔",
         "text": "雨"
