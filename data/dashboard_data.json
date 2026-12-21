@@ -1,9 +1,21 @@
 {
   "volcano": {
     "hasAshfallWarning": true,
-    "directionText": "南東（垂水・鹿屋方向）",
-    "validUntil": "2026-12-22T04:21:44.558Z",
+    "directionText": "北東（霧島市福山方向）",
+    "validUntil": "2026-12-22T11:18:42.829Z",
     "recentEruptions": [
+      {
+        "time": "2026-12-21T23:00:00Z",
+        "title": "降灰予報（定時）"
+      },
+      {
+        "time": "2026-12-21T20:00:00Z",
+        "title": "降灰予報（定時）"
+      },
+      {
+        "time": "2026-12-21T17:00:00Z",
+        "title": "降灰予報（定時）"
+      },
       {
         "time": "2026-12-21T14:00:00Z",
         "title": "降灰予報（定時）"
@@ -30,18 +42,6 @@
       },
       {
         "time": "2026-12-20T23:00:00Z",
-        "title": "降灰予報（定時）"
-      },
-      {
-        "time": "2026-12-20T20:00:00Z",
-        "title": "降灰予報（定時）"
-      },
-      {
-        "time": "2026-12-20T17:00:00Z",
-        "title": "降灰予報（定時）"
-      },
-      {
-        "time": "2026-12-20T14:00:00Z",
         "title": "降灰予報（定時）"
       }
     ],
@@ -94,13 +94,13 @@
   },
   "hourlyForecast": [
     {
-      "time": "22:00",
+      "time": "5:00",
       "offset": -3,
-      "temp": 9,
-      "windSpeed": 23.4,
-      "windDir": 340,
-      "windSpeed1000m": 20.3,
-      "windDir1000m": 354,
+      "temp": 8,
+      "windSpeed": 23.2,
+      "windDir": 352,
+      "windSpeed1000m": 24.5,
+      "windDir1000m": 2,
       "pressure": 1027,
       "info": {
         "icon": "☀️",
@@ -108,84 +108,84 @@
       }
     },
     {
-      "time": "23:00",
+      "time": "6:00",
       "offset": -2,
-      "temp": 9,
-      "windSpeed": 23.7,
-      "windDir": 340,
-      "windSpeed1000m": 23.8,
-      "windDir1000m": 360,
-      "pressure": 1027.1,
+      "temp": 8,
+      "windSpeed": 22.8,
+      "windDir": 0,
+      "windSpeed1000m": 23.4,
+      "windDir1000m": 3,
+      "pressure": 1027.5,
       "info": {
         "icon": "☀️",
         "text": "快晴"
       }
     },
     {
-      "time": "0:00",
+      "time": "7:00",
       "offset": -1,
-      "temp": 9,
-      "windSpeed": 23.8,
-      "windDir": 341,
-      "windSpeed1000m": 26,
-      "windDir1000m": 3,
-      "pressure": 1027,
+      "temp": 8,
+      "windSpeed": 20.5,
+      "windDir": 6,
+      "windSpeed1000m": 20.6,
+      "windDir1000m": 6,
+      "pressure": 1027.9,
       "info": {
         "icon": "☀️",
         "text": "快晴"
       }
     },
     {
-      "time": "1:00",
+      "time": "8:00",
       "offset": 0,
-      "temp": 9,
-      "windSpeed": 23.5,
-      "windDir": 343,
-      "windSpeed1000m": 26.7,
-      "windDir1000m": 3,
-      "pressure": 1027,
+      "temp": 8,
+      "windSpeed": 15.9,
+      "windDir": 10,
+      "windSpeed1000m": 17,
+      "windDir1000m": 13,
+      "pressure": 1028,
       "info": {
         "icon": "☀️",
         "text": "快晴"
       }
     },
     {
-      "time": "2:00",
+      "time": "9:00",
       "offset": 1,
-      "temp": 9,
-      "windSpeed": 22.6,
-      "windDir": 343,
-      "windSpeed1000m": 26.3,
-      "windDir1000m": 2,
-      "pressure": 1027.1,
+      "temp": 10,
+      "windSpeed": 10.2,
+      "windDir": 12,
+      "windSpeed1000m": 13.4,
+      "windDir1000m": 20,
+      "pressure": 1028.6,
       "info": {
         "icon": "☀️",
         "text": "快晴"
       }
     },
     {
-      "time": "3:00",
+      "time": "10:00",
       "offset": 2,
-      "temp": 9,
-      "windSpeed": 21.7,
-      "windDir": 345,
-      "windSpeed1000m": 25.6,
-      "windDir1000m": 1,
-      "pressure": 1027.2,
+      "temp": 11,
+      "windSpeed": 3.9,
+      "windDir": 10,
+      "windSpeed1000m": 9.8,
+      "windDir1000m": 24,
+      "pressure": 1029.2,
       "info": {
         "icon": "☀️",
         "text": "快晴"
       }
     },
     {
-      "time": "4:00",
+      "time": "11:00",
       "offset": 3,
-      "temp": 9,
-      "windSpeed": 21.2,
-      "windDir": 353,
-      "windSpeed1000m": 24.9,
-      "windDir1000m": 2,
-      "pressure": 1027.2,
+      "temp": 13,
+      "windSpeed": 2.7,
+      "windDir": 67,
+      "windSpeed1000m": 6,
+      "windDir1000m": 25,
+      "pressure": 1028.7,
       "info": {
         "icon": "☀️",
         "text": "快晴"
