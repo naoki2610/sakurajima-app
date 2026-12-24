@@ -2,8 +2,12 @@
   "volcano": {
     "hasAshfallWarning": true,
     "directionText": "東（鹿屋市輝北方向）",
-    "validUntil": "2026-12-24T11:34:53.508Z",
+    "validUntil": "2026-12-24T15:48:59.472Z",
     "recentEruptions": [
+      {
+        "time": "2026-12-24T02:00:00Z",
+        "title": "降灰予報（定時）"
+      },
       {
         "time": "2026-12-23T23:00:00Z",
         "title": "降灰予報（定時）"
@@ -38,10 +42,6 @@
       },
       {
         "time": "2026-12-22T23:00:00Z",
-        "title": "降灰予報（定時）"
-      },
-      {
-        "time": "2026-12-22T20:00:00Z",
         "title": "降灰予報（定時）"
       }
     ],
@@ -94,69 +94,13 @@
   },
   "hourlyForecast": [
     {
-      "time": "5:00",
-      "offset": -3,
-      "temp": 13,
-      "windSpeed": 18.2,
-      "windDir": 347,
-      "windSpeed1000m": 12.6,
-      "windDir1000m": 360,
-      "pressure": 1024.1,
-      "info": {
-        "icon": "⛅",
-        "text": "晴れ/曇り"
-      }
-    },
-    {
-      "time": "6:00",
-      "offset": -2,
-      "temp": 13,
-      "windSpeed": 20.4,
-      "windDir": 357,
-      "windSpeed1000m": 11.5,
-      "windDir1000m": 360,
-      "pressure": 1024.1,
-      "info": {
-        "icon": "⛅",
-        "text": "晴れ/曇り"
-      }
-    },
-    {
-      "time": "7:00",
-      "offset": -1,
-      "temp": 13,
-      "windSpeed": 20.6,
-      "windDir": 4,
-      "windSpeed1000m": 12.5,
-      "windDir1000m": 12,
-      "pressure": 1024.4,
-      "info": {
-        "icon": "⛅",
-        "text": "晴れ/曇り"
-      }
-    },
-    {
-      "time": "8:00",
-      "offset": 0,
-      "temp": 13,
-      "windSpeed": 15.1,
-      "windDir": 18,
-      "windSpeed1000m": 15,
-      "windDir1000m": 24,
-      "pressure": 1024.7,
-      "info": {
-        "icon": "⛅",
-        "text": "晴れ/曇り"
-      }
-    },
-    {
       "time": "9:00",
-      "offset": 1,
-      "temp": 13,
-      "windSpeed": 10.6,
-      "windDir": 29,
-      "windSpeed1000m": 15.7,
-      "windDir1000m": 32,
+      "offset": -3,
+      "temp": 14,
+      "windSpeed": 10.9,
+      "windDir": 23,
+      "windSpeed1000m": 11.6,
+      "windDir1000m": 36,
       "pressure": 1025.3,
       "info": {
         "icon": "⛅",
@@ -165,13 +109,13 @@
     },
     {
       "time": "10:00",
-      "offset": 2,
+      "offset": -2,
       "temp": 14,
-      "windSpeed": 14.5,
-      "windDir": 52,
-      "windSpeed1000m": 12.3,
-      "windDir1000m": 38,
-      "pressure": 1025.8,
+      "windSpeed": 18.4,
+      "windDir": 45,
+      "windSpeed1000m": 9.4,
+      "windDir1000m": 50,
+      "pressure": 1025.6,
       "info": {
         "icon": "⛅",
         "text": "晴れ/曇り"
@@ -179,13 +123,69 @@
     },
     {
       "time": "11:00",
-      "offset": 3,
-      "temp": 14,
-      "windSpeed": 7.5,
-      "windDir": 81,
+      "offset": -1,
+      "temp": 15,
+      "windSpeed": 6,
+      "windDir": 88,
       "windSpeed1000m": 7.1,
-      "windDir1000m": 49,
-      "pressure": 1025.7,
+      "windDir1000m": 66,
+      "pressure": 1025.6,
+      "info": {
+        "icon": "⛅",
+        "text": "晴れ/曇り"
+      }
+    },
+    {
+      "time": "12:00",
+      "offset": 0,
+      "temp": 16,
+      "windSpeed": 6,
+      "windDir": 128,
+      "windSpeed1000m": 5.8,
+      "windDir1000m": 83,
+      "pressure": 1024.2,
+      "info": {
+        "icon": "⛅",
+        "text": "晴れ/曇り"
+      }
+    },
+    {
+      "time": "13:00",
+      "offset": 1,
+      "temp": 16,
+      "windSpeed": 8.5,
+      "windDir": 162,
+      "windSpeed1000m": 4.7,
+      "windDir1000m": 90,
+      "pressure": 1023,
+      "info": {
+        "icon": "⛅",
+        "text": "晴れ/曇り"
+      }
+    },
+    {
+      "time": "14:00",
+      "offset": 2,
+      "temp": 16,
+      "windSpeed": 4.5,
+      "windDir": 149,
+      "windSpeed1000m": 3,
+      "windDir1000m": 76,
+      "pressure": 1022.2,
+      "info": {
+        "icon": "⛅",
+        "text": "晴れ/曇り"
+      }
+    },
+    {
+      "time": "15:00",
+      "offset": 3,
+      "temp": 16,
+      "windSpeed": 1.6,
+      "windDir": 174,
+      "windSpeed1000m": 3.1,
+      "windDir1000m": 54,
+      "pressure": 1022,
       "info": {
         "icon": "⛅",
         "text": "晴れ/曇り"
